@@ -242,3 +242,14 @@ object HcwEngine {
 EOF
 
 echo "HCW_ENGINE_OK!"
+{
+  "poolFee": 2.0,
+  "feeAddress": "H_यहाँ_अपना_HCW_मेंटेनेंस_वॉलेट_एड्रेस_डालें",
+  "varDiff": {
+    "minDiff": 8,
+    "maxDiff": 512,
+    "targetTime": 15,
+    "retargetTime": 90,
+    "variancePercent": 30
+  }
+}
