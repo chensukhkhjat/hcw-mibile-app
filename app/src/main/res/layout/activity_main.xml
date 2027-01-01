@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#0F172A">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Honest Chain World (HCW)"
+        android:textColor="#38BDF8"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Creator: Chen Sukh Kurdiya Pawa"
+        android:textColor="#94A3B8"
+        android:textSize="13sp"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Status: Ready (50m Mining + 10m Break)"
+        android:textColor="#22C55E"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="14dp"
+        android:background="#1E293B"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvCoins"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Matured HCW: 0.000000\nPending (100-Block): 0.000000"
+        android:textColor="#F8FAFC"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#1E293B"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btnStartMining"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="START 24x7 MINING / DAILY CHECK-IN"
+        android:backgroundTint="#2563EB"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnRefresh"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="REFRESH LIVE BALANCE"
+        android:backgroundTint="#334155"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
